@@ -1,0 +1,37 @@
+name: update-shizheng
+
+# 每天北京时间 08:23 左右运行（GitHub 定时为 UTC，且高峰期可能延迟几分钟）
+on:
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch: {}   # 允许在 Actions 页面手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch politics
+        run: python fetch_shizheng.py
+
+      - name: Commit updated politics.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add politics.json
+          if git diff --cached --quiet; then
+            echo "politics.json 无变化"
+          else
+            git commit -m "chore: update politics.json"
+            git push
+          fi
