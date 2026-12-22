@@ -1,6 +1,22 @@
 {
   "politics": [
     {
+      "date": "2026-12-21",
+      "title": "刚刚闭幕的中央经济工作会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，为做好明年和今后一个时期经济工作指明方向、提供遵循。",
+      "summary": "",
+      "points": [],
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089432.htm"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "summary": "",
+      "points": [],
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089365.htm"
+    },
+    {
       "date": "2026-12-16",
       "title": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "summary": "",
@@ -257,7 +273,7 @@
       "url": "https://www.gov.cn/zhengce/content/202609/content_7080627.htm"
     }
   ],
-  "updated_at": "2026-12-21 05:54:11",
+  "updated_at": "2026-12-22 06:50:40",
   "sources": [
     "https://www.gov.cn/pushinfo/v150203/index.htm",
     "https://www.gov.cn/zhengce/"
