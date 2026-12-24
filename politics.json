@@ -1,6 +1,22 @@
 {
   "politics": [
     {
+      "date": "2027-01-01",
+      "title": "近期，《生产安全事故隐患排查治理条例》公布，将于2027年1月1日起施行。制定条例有何主要考虑，具体包括哪些内容？应急管理部23日举行发布会，对此进行解读。",
+      "summary": "",
+      "points": [],
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089581.htm"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "summary": "",
+      "points": [],
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm"
+    },
+    {
       "date": "2026-12-21",
       "title": "刚刚闭幕的中央经济工作会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，为做好明年和今后一个时期经济工作指明方向、提供遵循。",
       "summary": "",
@@ -273,7 +289,7 @@
       "url": "https://www.gov.cn/zhengce/content/202609/content_7080627.htm"
     }
   ],
-  "updated_at": "2026-12-23 06:14:52",
+  "updated_at": "2026-12-24 06:23:01",
   "sources": [
     "https://www.gov.cn/pushinfo/v150203/index.htm",
     "https://www.gov.cn/zhengce/"
